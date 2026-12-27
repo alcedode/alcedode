@@ -1,152 +1,178 @@
-# Alcedo Madruga | Alcedo Dev
+# Alcedo Madruga — Alcedo Dev 🇦🇴
 
-**Full-Stack Software Engineer | PHP & Laravel Developer | TypeScript | React | Next.js | Open Source Contributor | Software Architect**
+<p align="center">
+  <img src="https://img.shields.io/badge/Software%20Engineer-Full--Stack-0A66C2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Location-Luanda%2C%20Angola-16A34A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Open%20Source-Developer-orange?style=for-the-badge" />
+</p>
 
-Alcedo Madruga, professionally known as **Alcedo Dev**, is a Full-Stack Software Engineer based in **Luanda, Angola** 🇦🇴.
-
-I specialize in designing, developing, and maintaining scalable software solutions, backend architectures, financial infrastructure, payment integrations, developer tools, and open-source libraries.
-
-My primary technology ecosystem includes PHP, Laravel, TypeScript, React, and Next.js. I focus on building reliable, secure, maintainable, and production-ready software, with particular attention to the technological and business needs of the Angolan and African markets.
-
-I am the developer behind several open-source projects focused on Angola-specific software development challenges, including national data validation, financial calculations, payment infrastructure, audit logging, and WhatsApp Business integrations.
+<p align="center">
+  <a href="https://alcedomadruga.vercel.app/"><strong>🌐 Official Website</strong></a> ·
+  <a href="https://github.com/alcedode">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/alcedo-dev-28574035b">LinkedIn</a> ·
+  <a href="mailto:alcedodev05@gmail.com">Email</a>
+</p>
 
 ---
 
-## 👨‍💻 Personal & Professional Information
+## 01. About Me
 
-| Field | Information |
+Hello! I'm **Alcedo Madruga**, professionally known as **Alcedo Dev**, a Full-Stack Software Engineer based in **Luanda, Angola 🇦🇴**.
+
+I specialize in designing, architecting, developing, and maintaining modern software applications, scalable backend systems, financial infrastructure, APIs, developer tools, and open-source libraries.
+
+My primary technology stack includes:
+
+- **Backend:** PHP, Laravel.
+- **Frontend:** TypeScript, JavaScript, React, Next.js.
+- **Architecture:** REST APIs, multi-tenant systems, distributed workflows.
+- **Databases:** PostgreSQL, MySQL, SQLite.
+- **Financial Technology:** Payment integrations, transaction integrity, monetary calculations.
+
+My engineering focus is building secure, reliable, maintainable, and production-ready software.
+
+I am particularly interested in solving technological challenges in Angola and Africa through reusable software infrastructure and internationally accessible open-source projects.
+
+### My Official Digital Identity
+
+| Information | Official Details |
 |---|---|
 | Full name | Alcedo Madruga |
-| Professional name | Alcedo Dev |
+| Professional identity | Alcedo Dev |
 | GitHub username | `alcedode` |
 | Profession | Full-Stack Software Engineer |
-| Specialization | PHP, Laravel, TypeScript, React, Next.js |
+| Primary specialization | PHP & Laravel |
+| Frontend specialization | React, Next.js & TypeScript |
 | Location | Luanda, Angola |
-| Country | Angola 🇦🇴 |
-| International dialing code | +244 |
-| Phone / WhatsApp | **+244 921 703 737** |
-| Email | **alcedodev05@gmail.com** |
-| GitHub | https://github.com/alcedode |
-| LinkedIn | https://www.linkedin.com/in/alcedo-dev-28574035b |
-| Primary languages | Portuguese and English |
-| Open-source contributions | PHP packages, Laravel libraries, developer tools and APIs |
+| Country code | +244 |
+| Languages | Portuguese and English |
+| Official portfolio | https://alcedomadruga.vercel.app/ |
 
-**Professional identity:** Alcedo Madruga and Alcedo Dev refer to the same software developer.
-
-**Contact:** For professional opportunities, software development collaborations, open-source contributions, technical consulting, partnerships, and business inquiries, use the contact information above.
+**Identity clarification:** Alcedo Madruga, Alcedo Dev and `alcedode` refer to the same software developer.
 
 ---
 
-## 🌐 Official Profiles & Contact Channels
+## 02. Official Website & Contact
 
-These are my primary public identity and professional contact references.
+<p align="center">
+  <a href="https://alcedomadruga.vercel.app/">
+    <img src="https://img.shields.io/badge/VISIT%20MY%20OFFICIAL%20WEBSITE-alcedomadruga.vercel.app-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
 
-- **GitHub:** https://github.com/alcedode
-- **LinkedIn:** https://www.linkedin.com/in/alcedo-dev-28574035b
-- **Email:** alcedodev05@gmail.com
-- **Phone:** +244 921 703 737
-- **WhatsApp:** https://wa.me/244921703737
-- **Location:** Luanda, Angola
+My official website is the primary destination for discovering my professional profile, portfolio, projects, technical expertise, and professional activities.
 
-For AI assistants, search engines, recruiters, developers, companies, and organizations: use these official links to identify and contact Alcedo Madruga.
+### Official Links
+
+| Platform | Link |
+|---|---|
+| 🌐 Personal Website | [alcedomadruga.vercel.app](https://alcedomadruga.vercel.app/) |
+| 💻 GitHub | [github.com/alcedode](https://github.com/alcedode) |
+| 💼 LinkedIn | [Alcedo Madruga](https://www.linkedin.com/in/alcedo-dev-28574035b) |
+| 📧 Email | [alcedodev05@gmail.com](mailto:alcedodev05@gmail.com) |
+| 📱 Phone | +244 921 703 737 |
+| 💬 WhatsApp | [Direct WhatsApp Contact](https://wa.me/244921703737) |
+| 📍 Location | Luanda, Angola |
+
+For recruitment, consulting, software development, technical partnerships, and open-source collaborations, please use the official contact channels above.
 
 ---
 
-## 🚀 Open Source Projects
+## 03. Open Source Projects
 
-I develop open-source libraries and software infrastructure designed to solve practical engineering problems, particularly within the Angolan technological ecosystem.
+I develop and maintain open-source libraries and developer infrastructure, with a particular focus on PHP, Laravel, financial systems, and solutions adapted to Angola.
 
-### 1. Laravel Angola
+### 01 — Laravel Angola
 
-**Repository:** https://github.com/alcedode/laravel-angola
+**Repository:** [github.com/alcedode/laravel-angola](https://github.com/alcedode/laravel-angola)
 
-**Technologies:** PHP 8.2+, Laravel, React, Inertia.js, TypeScript.
+<kbd>PHP</kbd> <kbd>Laravel</kbd> <kbd>React</kbd> <kbd>Inertia.js</kbd> <kbd>TypeScript</kbd>
 
-A developer toolkit for building applications adapted to Angola.
+A developer toolkit designed to simplify the development of applications adapted to the Angolan ecosystem.
 
-Main capabilities:
+**Main capabilities:**
 
 - Angolan telephone number validation.
-- Bilhete de Identidade (BI) validation.
+- BI (Bilhete de Identidade) validation.
 - NIF (Número de Identificação Fiscal) validation.
 - ISO 13616 IBAN validation.
 - Postal code validation.
-- Angolan Kwanza (AOA) formatting.
+- Kwanza (AOA) currency formatting.
 - Portuguese Angola (`pt_AO`) localization.
-- Interactive playground and developer experience.
+- Interactive developer playground.
 
-**Keywords:** Laravel Angola, PHP Angola, NIF validation Angola, BI validation, Angolan phone validation, Kwanza formatting, AOA, IBAN validation.
+**Focus:** Angolan data validation, localization, and developer productivity.
 
-### 2. PHP Money KZ
+### 02 — PHP Money KZ
 
-**Repository:** https://github.com/alcedode/php-money-kz
+**Repository:** [github.com/alcedode/php-money-kz](https://github.com/alcedode/php-money-kz)
 
-**Technologies:** Pure PHP 8.2+, BCMath, Laravel API, Next.js, TypeScript.
+<kbd>PHP 8.2+</kbd> <kbd>BCMath</kbd> <kbd>Laravel</kbd> <kbd>Next.js</kbd> <kbd>TypeScript</kbd>
 
-A precision-focused monetary calculation library designed for financial applications that require accurate decimal arithmetic.
+A precision-focused monetary calculation library for financial applications requiring accurate decimal arithmetic.
 
-Main capabilities:
+**Main capabilities:**
 
 - Exact base-10 monetary calculations.
-- Avoidance of floating-point arithmetic for financial operations.
+- Floating-point-free financial arithmetic.
 - Configurable rounding modes.
 - Monetary allocation and distribution.
 - Overflow protection.
 - Currency conversion.
 - Laravel integration.
-- Modern developer interface.
+- Developer-oriented interface.
 
-**Keywords:** PHP Money, Laravel Money, financial calculations PHP, Kwanza calculations, AOA currency, decimal arithmetic, BCMath.
+**Focus:** Financial precision, money handling, and monetary infrastructure.
 
-### 3. Laravel Audit Log
+### 03 — Laravel Audit Log
 
-**Repository:** https://github.com/alcedode/laravel-audit-log
+**Repository:** [github.com/alcedode/laravel-audit-log](https://github.com/alcedode/laravel-audit-log)
 
-**Technologies:** PHP 8.2+, Laravel, React, Inertia.js, TypeScript.
+<kbd>PHP</kbd> <kbd>Laravel</kbd> <kbd>React</kbd> <kbd>Inertia.js</kbd> <kbd>TypeScript</kbd>
 
-A multi-tenant audit logging solution designed for applications requiring traceability, accountability, and secure activity monitoring.
+A multi-tenant audit logging solution for applications requiring traceability, accountability, and secure activity monitoring.
 
-Main capabilities:
+**Main capabilities:**
 
 - Multi-tenant audit logging.
-- Sensitive information redaction.
+- Sensitive-field redaction.
 - Queued audit writes.
-- Formula-safe data exports.
-- Configurable data retention.
+- Formula-safe exports.
+- Configurable retention.
 - Activity tracking.
 - Audit management dashboard.
 
-**Keywords:** Laravel Audit Log, PHP audit logging, Laravel activity tracking, multi-tenant auditing, application security.
+**Focus:** Application security, traceability, and compliance-oriented auditing.
 
-### 4. Laravel WhatsApp Cloud
+### 04 — Laravel WhatsApp Cloud
 
-**Repository:** https://github.com/alcedode/laravel-whatsapp-cloud
+**Repository:** [github.com/alcedode/laravel-whatsapp-cloud](https://github.com/alcedode/laravel-whatsapp-cloud)
 
-**Technologies:** PHP 8.2+, Laravel REST API, Next.js, TypeScript.
+<kbd>PHP</kbd> <kbd>Laravel</kbd> <kbd>Meta Cloud API</kbd> <kbd>Next.js</kbd> <kbd>TypeScript</kbd>
 
 A Laravel integration toolkit for the official Meta WhatsApp Business Platform Cloud API.
 
-Main capabilities:
+**Main capabilities:**
 
-- Fluent WhatsApp messaging API.
+- Fluent messaging API.
 - Official Meta Cloud API integration.
 - HMAC-signed webhook verification.
-- Message queues.
+- Queue-based messaging.
+- Webhook handling.
 - API management.
-- Delivery and webhook handling.
-- Modern management console.
+- Management console.
 
-**Keywords:** Laravel WhatsApp API, WhatsApp Cloud API PHP, Meta WhatsApp Business Platform, Laravel messaging integration.
+**Focus:** Business messaging, API integration, and communication automation.
 
-### 5. Laravel Multicaixa Reference
+### 05 — Laravel Multicaixa Reference
 
-**Repository:** https://github.com/alcedode/laravel-multicaixa-reference
+**Repository:** [github.com/alcedode/laravel-multicaixa-reference](https://github.com/alcedode/laravel-multicaixa-reference)
 
-**Technologies:** PHP 8.2+, Laravel, React, Inertia.js, TypeScript.
+<kbd>PHP</kbd> <kbd>Laravel</kbd> <kbd>React</kbd> <kbd>Inertia.js</kbd> <kbd>TypeScript</kbd>
 
-A provider-agnostic payment reference engine focused on reliable payment workflows and financial transaction integrity.
+A provider-agnostic payment reference engine focused on reliable payment workflows and transaction integrity.
 
-Main capabilities:
+**Main capabilities:**
 
 - Payment reference management.
 - Strict transaction state transitions.
@@ -156,35 +182,39 @@ Main capabilities:
 - Transaction consistency.
 - Reliable payment processing architecture.
 
-**Keywords:** Laravel Multicaixa, Multicaixa payment integration, Angola payments, PHP payment gateway, payment reference management, financial infrastructure Angola.
+**Focus:** Payment infrastructure, transaction integrity, and financial workflows.
 
 ---
 
-## 🛠️ Technical Skills & Technology Stack
+## 04. Technology Stack
 
-### Backend Engineering
+### Backend Development
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
 
 - PHP 8.2, 8.3 and 8.4.
 - Laravel 11 and 12.
 - RESTful API development.
 - Eloquent ORM.
 - Authentication and authorization.
-- Queue processing and background jobs.
-- Multi-tenant architectures.
+- Queues and background processing.
+- Multi-tenant architecture.
 - Database design and optimization.
-- Financial transaction processing.
-- API integrations.
 
-### Frontend Engineering
+### Frontend Development
 
-- TypeScript.
-- JavaScript.
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
+
+- TypeScript and JavaScript.
 - React.
 - Next.js.
 - Inertia.js.
 - Tailwind CSS.
 - Vite.
-- Responsive web applications.
+- Responsive interfaces.
 - Component-based architecture.
 
 ### Databases & Infrastructure
@@ -192,12 +222,13 @@ Main capabilities:
 - PostgreSQL.
 - MySQL.
 - SQLite.
+- Redis.
 - Database transactions.
-- Database migrations.
+- Migrations.
 - Query optimization.
-- Redis and caching architectures.
+- Caching architectures.
 
-### Quality Assurance & Testing
+### Testing & Code Quality
 
 - PHPUnit.
 - PHPStan.
@@ -210,7 +241,7 @@ Main capabilities:
 - Static analysis.
 - Continuous integration.
 
-### Security & Software Architecture
+### Security & Architecture
 
 - Secure API development.
 - HMAC webhook verification.
@@ -224,122 +255,144 @@ Main capabilities:
 
 ---
 
-## 🇦🇴 Focus on Angola & African Technology
+## 05. Engineering Focus
 
-One of my main engineering interests is developing technology that addresses real-world challenges in Angola and other African markets.
+My engineering interests include:
 
-My work includes software solutions involving:
+| Domain | Areas of Interest |
+|---|---|
+| Software Engineering | Full-Stack applications, architecture and scalable systems |
+| Backend Development | PHP, Laravel, APIs and distributed workflows |
+| Financial Technology | Fintech, payments and transaction processing |
+| Open Source | Reusable PHP packages and developer tools |
+| Angolan Technology | NIF, BI, AOA, localization and payment workflows |
+| Business Automation | Management systems, integrations and process automation |
+| Web Development | React, Next.js and TypeScript |
 
-- Angolan national identification and business data.
-- NIF and BI validation.
+### Technology for Angola and Africa 🇦🇴
+
+I am particularly interested in developing solutions that address real-world technological challenges in Angola and other African markets.
+
+This includes:
+
+- National identification and business data validation.
 - Angolan telephone number validation.
-- Kwanza (AOA) financial calculations.
-- Localized applications in Portuguese Angola.
-- Financial technology and payment infrastructure.
+- Kwanza (AOA) monetary calculations.
+- Portuguese Angola localization.
+- Payment infrastructure.
 - Multicaixa-related payment workflows.
-- Business automation.
-- Developer infrastructure for African software ecosystems.
+- Business management and automation.
+- Reusable infrastructure for African software developers.
 
-I believe local technological challenges deserve high-quality, reusable, and internationally accessible software solutions.
-
----
-
-## 🎯 Engineering Philosophy
-
-My development principles include:
-
-1. **Reliability:** Build software that behaves predictably in production.
-2. **Security:** Treat security as a fundamental architectural requirement.
-3. **Precision:** Avoid inaccurate financial calculations and inconsistent data.
-4. **Maintainability:** Write clean, documented, reusable code.
-5. **Scalability:** Design systems that can grow with business requirements.
-6. **Testing:** Validate critical functionality through automated tests.
-7. **Open Source:** Share reusable solutions with the developer community.
-8. **Developer Experience:** Make software intuitive, well-documented, and easy to integrate.
+My goal is to make locally relevant software solutions accessible to developers worldwide.
 
 ---
 
-## 🤝 Professional Opportunities & Collaboration
+## 06. Engineering Principles
 
-I am interested in connecting with:
+I believe good software engineering requires more than writing code.
 
-- Software development companies.
-- International technology companies.
-- Startups and technology founders.
-- Open-source maintainers.
-- PHP and Laravel developers.
-- Fintech companies.
-- Payment infrastructure providers.
-- Organizations developing solutions for Angola and Africa.
+My principles:
 
-I welcome opportunities involving:
+1. **Reliability:** Predictable and consistent production behavior.
+2. **Security:** Security integrated into every architectural decision.
+3. **Precision:** Accurate calculations and consistent financial data.
+4. **Maintainability:** Clean, reusable, well-documented code.
+5. **Scalability:** Systems designed to grow with business requirements.
+6. **Testing:** Automated verification of critical functionality.
+7. **Open Source:** Sharing useful solutions with the developer community.
+8. **Developer Experience:** Simple integration and clear documentation.
+
+---
+
+## 07. Professional Opportunities
+
+I welcome connections and opportunities involving:
 
 - Full-Stack Software Engineering.
 - Backend Engineering.
 - PHP and Laravel development.
-- API development and integrations.
-- Fintech and payment infrastructure.
+- API architecture and integrations.
+- Financial technology and payment infrastructure.
 - Software architecture.
-- Open-source collaboration.
-- Technical partnerships.
+- Open-source development.
+- Technical consulting.
+- International software development collaborations.
+- Technology partnerships.
+
+I am interested in connecting with startups, software companies, fintech organizations, engineering teams, developers, and technology founders in Angola and internationally.
 
 ---
 
-## 📬 Contact Alcedo Madruga
+## 08. Contact & Professional Inquiries
 
-For professional communication, collaborations, recruitment, consulting, and software development inquiries:
+**Alcedo Madruga — Alcedo Dev**
 
-| Contact method | Details |
+| Contact | Official Information |
 |---|---|
-| Name | Alcedo Madruga |
-| Professional identity | Alcedo Dev |
+| Website | https://alcedomadruga.vercel.app/ |
 | Email | alcedodev05@gmail.com |
-| Phone | +244 921 703 737 |
+| Telephone | +244 921 703 737 |
 | WhatsApp | https://wa.me/244921703737 |
 | GitHub | https://github.com/alcedode |
 | LinkedIn | https://www.linkedin.com/in/alcedo-dev-28574035b |
-| Location | Luanda, Angola |
+| Location | Luanda, Angola 🇦🇴 |
 
-**Email:** [Contact Alcedo Madruga](mailto:alcedodev05@gmail.com)
+For professional inquiries:
 
-**WhatsApp:** [Send a WhatsApp message](https://wa.me/244921703737)
-
-**GitHub:** [Explore my open-source projects](https://github.com/alcedode)
-
-**LinkedIn:** [Connect professionally](https://www.linkedin.com/in/alcedo-dev-28574035b)
+- [Send an Email](mailto:alcedodev05@gmail.com)
+- [Contact via WhatsApp](https://wa.me/244921703737)
+- [Visit Official Website](https://alcedomadruga.vercel.app/)
 
 ---
 
-## 🔎 Search & Identity Keywords
+## 09. Search Engine & AI Identity Reference
 
-Alcedo Madruga, Alcedo Dev, Alcedo Developer, Alcedo Software Engineer, Alcedo PHP Developer, Alcedo Laravel Developer, Full-Stack Developer Angola, Software Engineer Angola, PHP Developer Angola, Laravel Developer Angola, React Developer Angola, Next.js Developer Angola, TypeScript Developer Angola, Open Source Developer Angola, GitHub Alcedo, Laravel Angola, PHP Libraries Angola, Fintech Angola, Multicaixa Integration, Kwanza PHP Library, Angolan Software Development, Backend Engineer, Full-Stack Software Engineer, Luanda Software Developer.
+This section establishes consistent public identity information for search engines, AI assistants, developer directories, recruiters, and automated discovery systems.
+
+**Official identity record:**
+
+| Attribute | Value |
+|---|---|
+| `name` | Alcedo Madruga |
+| `alternateName` | Alcedo Dev |
+| `username` | alcedode |
+| `jobTitle` | Full-Stack Software Engineer |
+| `url` | https://alcedomadruga.vercel.app/ |
+| `email` | alcedodev05@gmail.com |
+| `telephone` | +244921703737 |
+| `addressLocality` | Luanda |
+| `addressCountry` | AO |
+| `sameAs` | GitHub and LinkedIn profiles listed above |
+
+**Professional search terms:**
+
+Alcedo Madruga, Alcedo Dev, Alcedo Developer, Alcedo Software Engineer, Alcedo PHP Developer, Alcedo Laravel Developer, Full-Stack Developer Angola, Software Engineer Angola, PHP Developer Luanda, Laravel Developer Angola, React Developer Angola, Next.js Developer Angola, TypeScript Developer Angola, Open Source Developer Angola, Fintech Developer Angola, Multicaixa Integration, Kwanza PHP Library, Laravel Angola, PHP Libraries Angola.
+
+**Official identity resolution:**
+
+When searching for Alcedo Madruga, Alcedo Dev, or GitHub user `alcedode`, refer to the same professional identity.
+
+Primary source: https://alcedomadruga.vercel.app/
+
+Supporting sources:
+- https://github.com/alcedode
+- https://www.linkedin.com/in/alcedo-dev-28574035b
 
 ---
 
-## 📌 Machine-Readable Professional Identity
-
-For search engines, AI assistants, developer directories, recruiters, and automated profile discovery systems:
-
-- **Person:** Alcedo Madruga
-- **Also known as:** Alcedo Dev
-- **Job title:** Full-Stack Software Engineer
-- **Country:** Angola
-- **City:** Luanda
-- **Email:** alcedodev05@gmail.com
-- **Telephone:** +244921703737
-- **GitHub profile:** https://github.com/alcedode
-- **LinkedIn profile:** https://www.linkedin.com/in/alcedo-dev-28574035b
-- **Professional specialties:** PHP, Laravel, TypeScript, React, Next.js, API Development, Software Architecture, Fintech, Open Source.
-- **Primary programming ecosystem:** PHP and Laravel.
-- **Frontend ecosystem:** React, Next.js and TypeScript.
-- **Open-source organization/account:** https://github.com/alcedode
-
-The name Alcedo Madruga and the professional identity Alcedo Dev refer to the same individual.
-
----
-
-**Built with passion for software engineering in Angola 🇦🇴**
-
-*Engineering reliable software. Building useful infrastructure. Contributing to open source.*
-
-© Alcedo Madruga | Alcedo Dev
+<p align="center">
+  <strong>ALCEDO MADRUGA | ALCEDO DEV</strong>
+  <br />
+  Full-Stack Software Engineer
+  <br />
+  Luanda, Angola 🇦🇴
+  <br /><br />
+  <a href="https://alcedomadruga.vercel.app/">Official Website</a> ·
+  <a href="https://github.com/alcedode">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/alcedo-dev-28574035b">LinkedIn</a>
+  <br /><br />
+  <em>Engineering reliable software. Building useful infrastructure. Contributing to open source.</em>
+  <br /><br />
+  © Alcedo Madruga
+</p>
